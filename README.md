@@ -1,0 +1,2 @@
+# notes
+rust is life.
